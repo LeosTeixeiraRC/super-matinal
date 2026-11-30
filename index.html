@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Super Matinal 10 anos</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="app/telao.css">
+<style>
+/* versão online: a página nunca fica maior que a tela (no celular, o palco de 1536 px não pode alargar a página) */
+html,body{width:100%;height:100%;overflow:hidden}
+body{position:fixed;inset:0}
+#palco{position:absolute;left:0;top:0;transform-origin:0 0}
+#portao{padding:0 20px;text-align:center}
+@media (max-width:600px) and (orientation:portrait){#portao::after{content:"Dica: gire o celular para ver maior.";font:600 13px Inter,system-ui,sans-serif;opacity:.75;margin-top:10px}}
+</style>
+</head>
+<body>
+<div id="palco">
+  <div id="fundo">
+    <div id="fundoEscuro" class="fx escuro"></div>
+    <video id="bgLiquido" src="midia/fundo_ouro_liquido.mp4" data-poster="midia/fundo_ouro_liquido.jpg" muted loop playsinline preload="metadata"></video>
+    <video id="bgEstadio1" src="midia/interlojas/fundo_estadio1.mp4" data-poster="midia/interlojas/fundo_estadio1.jpg" muted loop playsinline preload="metadata"></video>
+    <video id="bgEstadio2" src="midia/interlojas/fundo_estadio2.mp4" data-poster="midia/interlojas/fundo_estadio2.jpg" muted loop playsinline preload="metadata"></video>
+    <video id="bgSpeakers" src="midia/speakers/fundo_speakers.mp4" data-poster="midia/speakers/fundo_speakers.jpg" muted loop playsinline preload="metadata"></video>
+    <video id="bgHerois" src="midia/herois/fundo_herois.mp4" data-poster="midia/herois/fundo_herois.jpg" muted loop playsinline preload="metadata"></video>
+    <video id="bgPremio" src="midia/premio/fundo_premiacao.mp4" data-poster="midia/premio/fundo_premiacao.jpg" muted loop playsinline preload="metadata"></video>
+    <div id="bgCoord" class="fx"><video class="cv" muted loop playsinline preload="metadata"></video><video class="cv" muted loop playsinline preload="metadata"></video><i class="cflash"></i></div>
+    <video id="bgParticulas" src="midia/fundo_particulas_ouro.mp4" data-poster="midia/fundo_particulas_ouro.jpg" muted loop playsinline preload="metadata"></video>
+  </div>
+  <div id="veu"></div>
+  <div id="cena"></div>
+  <div id="preto"></div>
+  <div id="guias"></div>
+</div>
+<div id="portao" style="display:none">
+  <b>Super Matinal · 10 anos · Rede Confiança</b>
+  <span>Clique aqui para começar (com som).</span>
+  <span style="font-size:13px;opacity:.75">Avance com <kbd>→</kbd>, clique na tela ou arraste para o lado · volte com <kbd>←</kbd> · <kbd>F</kbd> tela cheia · a barra embaixo mostra a lista de slides</span>
+</div>
+<script>window.SM_ONLINE = true;</script>
+<script src="app/config_padrao.js"></script>
+<script src="app/mapa_brasil.js"></script>
+<script src="app/ouro3d.js"></script>
+<script src="app/sync.js"></script>
+<script src="app/telao.js"></script>
+</body>
+</html>
